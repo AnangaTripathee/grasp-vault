@@ -1,0 +1,6 @@
+2026-11-30 16:50:30,446 INFO IMPORT run 56638474-4c0e-4bd5-bd52-273a98e6731c | acronym-etl-v1.0.0 script-sha256:e68ccbf5e360 | allocation 4415 rows (sha256 9cd3146307e9, match) | selected 1 | DATA_ROOT from config.local.env
+2026-11-30 16:50:30,447 INFO hashing acronym.tar.gz ...
+2026-11-30 16:50:40,813 INFO ingest run 56638474-4c0e-4bd5-bd52-273a98e6731c recorded as 'running' (MySQL 8.0.46, database cs430_team7)
+2026-11-30 16:50:40,964 INFO 1/1 files | {'loaded': 0, 'skipped_identical': 1, 'validated_dry_run': 0, 'rejected': 0, 'not_attempted': 0} | 6.93 files/s
+2026-11-30 16:50:40,965 INFO checking v_lineage_gaps (can take minutes on a fully loaded database)
+2026-11-30 16:50:41,034 INFO RESULT completed | exit 0 | files {'loaded': 0, 'skipped_identical': 1, 'validated_dry_run': 0, 'rejected': 0, 'not_attempted': 0} | grasps parsed 2000 loaded 0 skipped 2000 rejected 0 | flags failed {'load_pose_finite': 0, 'load_rotation_orthonormal': 0} | logs/acronym_import_20261130T225030Z_56638474_*

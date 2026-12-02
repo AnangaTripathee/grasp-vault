@@ -1,0 +1,2 @@
+ingest_run_id,source_file_relpath,source_object_id,split,sha256,bytes,grasps,outcome,object_in_gripper_1,failed_load_pose_finite,failed_load_rotation_orthonormal,note
+39d65e29-1540-4362-ba11-38a4806d8365,grasps/1Shelves_160684937ae737ec5057ad0f363d6ddd_0.009562610447288044.h5,160684937ae737ec5057ad0f363d6ddd,test,e6b056c99d422dae9c87b54532bd55c01851c45dc48ce1a371d4d507c90c05cd,235361,2000,loaded,1609,0,0,

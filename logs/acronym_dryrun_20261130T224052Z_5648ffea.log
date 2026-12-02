@@ -1,0 +1,4 @@
+2026-11-30 16:40:52,802 INFO DRY-RUN run 5648ffea-24ba-41c5-8e38-371c0cb857ee | acronym-etl-v1.0.0 script-sha256:e68ccbf5e360 | allocation 4415 rows (sha256 9cd3146307e9, match) | selected 1 | DATA_ROOT from default ./data
+2026-11-30 16:40:52,803 INFO hashing acronym.tar.gz ...
+2026-11-30 16:40:57,751 INFO 1/1 files | {'loaded': 0, 'skipped_identical': 0, 'validated_dry_run': 1, 'rejected': 0, 'not_attempted': 0} | 12.01 files/s
+2026-11-30 16:40:57,754 INFO RESULT passed | exit 0 | files {'loaded': 0, 'skipped_identical': 0, 'validated_dry_run': 1, 'rejected': 0, 'not_attempted': 0} | grasps parsed 2000 loaded 0 skipped 0 rejected 0 | flags failed {'load_pose_finite': 0, 'load_rotation_orthonormal': 0} | logs/acronym_dryrun_20261130T224052Z_5648ffea_*

@@ -1,0 +1,6 @@
+2026-11-30 21:33:20,004 INFO IMPORT run 8921e74f-f2b7-4eec-a41c-c3b36331f1eb | acronym-etl-v1.0.0 script-sha256:e68ccbf5e360 | allocation 4415 rows (sha256 9cd3146307e9, match) | selected 4415 | DATA_ROOT from config.local.env
+2026-11-30 21:33:20,005 INFO hashing acronym.tar.gz ...
+2026-11-30 21:33:30,794 INFO ingest run 8921e74f-f2b7-4eec-a41c-c3b36331f1eb recorded as 'running' (MySQL 8.0.46, database cs430_team7)
+2026-11-30 21:34:01,013 ERROR interrupted; the current file was rolled back
+2026-11-30 21:34:01,022 INFO RESULT failed | exit 130 | files {'loaded': 22, 'skipped_identical': 1, 'validated_dry_run': 0, 'rejected': 0, 'not_attempted': 0} | grasps parsed 48000 loaded 44000 skipped 2000 rejected 0 | flags failed {'load_pose_finite': 0, 'load_rotation_orthonormal': 0} | logs/acronym_import_20261201T033319Z_8921e74f_*
+2026-11-30 21:34:01,023 ERROR problem: interrupted by user

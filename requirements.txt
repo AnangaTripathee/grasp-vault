@@ -1,0 +1,5 @@
+# CS430 Team 7 - pinned Python dependencies (tested with CPython 3.13.2 on Windows 11).
+# Install into the project venv:  .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+h5py==3.16.0
+mysql-connector-python==26.10.0
+numpy==2.5.4

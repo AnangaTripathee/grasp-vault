@@ -1,0 +1,22 @@
+# Local environment and credentials
+.venv/
+venv/
+config.local.env
+__pycache__/
+*.pyc
+
+# Raw datasets
+/data/
+
+# Large export files; retain the small verification summary
+/exports/*
+!/exports/export_summary.json
+
+# Sample and alternative export folders
+/exports_*/
+
+# Backups and downloaded packages
+backup_*.sql
+*.zip
+*.tar
+*.tar.gz

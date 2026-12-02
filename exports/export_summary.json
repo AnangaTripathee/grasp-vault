@@ -1,0 +1,69 @@
+{
+  "mode": "full",
+  "started_at_utc": "2026-12-01T17:05:16.383776+00:00",
+  "status": "completed",
+  "headers_source": "Instructions section 16; schema v1.1 export views",
+  "files": [
+    {
+      "file": "export_manifest.csv",
+      "view": "v_export_manifest",
+      "query": "direct SELECT equivalent to view",
+      "rows": 44150000,
+      "expected_rows": 44150000,
+      "bytes": 32021919296,
+      "sha256": "a531389b672e02edcdf9de928bd70c54f3370c78867ae1fd28f0f108c9e6d13d",
+      "header_matches": true
+    },
+    {
+      "file": "object_properties_export.csv",
+      "view": "v_object_properties_export",
+      "query": "view",
+      "rows": 30905,
+      "expected_rows": 30905,
+      "bytes": 11687810,
+      "sha256": "11563bcdd506f0e79e006d7a2561a917d4de2365f5ed0fd4628a4ffa24878cb1",
+      "header_matches": true
+    },
+    {
+      "file": "scene_links_export.csv",
+      "view": "v_scene_links_export",
+      "query": "view",
+      "rows": 0,
+      "expected_rows": 0,
+      "bytes": 144,
+      "sha256": "c7a77657f8233dcfa55cdea0ae4bb128dcb9f6e79143fbc480906be8d5c44bbe",
+      "header_matches": true
+    },
+    {
+      "file": "grasp_validity_export.csv",
+      "view": "v_grasp_validity_export",
+      "query": "direct SELECT equivalent to view",
+      "rows": 17660000,
+      "expected_rows": 17660000,
+      "bytes": 3497796834,
+      "sha256": "0da3a6fb69f995a5a975cc2a2c6497a223c5fb1e356604750360cafa5091c131",
+      "header_matches": true
+    },
+    {
+      "file": "ingest_runs_export.csv",
+      "view": "v_ingest_runs_export",
+      "query": "view",
+      "rows": 4444,
+      "expected_rows": 4444,
+      "bytes": 7990041,
+      "sha256": "2477ba52138c89bccff9dddcdf9240d587893c9139c34d9e5fe9dde934545e69",
+      "header_matches": true
+    },
+    {
+      "file": "grasp_configurations_export.csv",
+      "view": "v_grasp_configurations_export",
+      "query": "view",
+      "rows": 0,
+      "expected_rows": 0,
+      "bytes": 185,
+      "sha256": "808b8b0c71f4a2cd4b468f4ce92fb468533ddf6c4d8ff7e86bbe926db7c2b483",
+      "header_matches": true
+    }
+  ],
+  "finished_at_utc": "2026-12-01T17:51:05.430728+00:00"
+}

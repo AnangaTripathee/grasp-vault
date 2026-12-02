@@ -1,0 +1,61 @@
+{
+  "allocation": {
+    "bytes": 1453163,
+    "relpath": "allocation/team_7.csv",
+    "rows": 4415,
+    "sha256": "9cd3146307e932ff325f82d588ff6bbe9fb0c7d5589bbc39352681b1b3cac73a",
+    "sha256sums": "match"
+  },
+  "archive": {
+    "bytes": 1713052866,
+    "relpath": "acronym.tar.gz",
+    "sha256": "984764bbf352119d9d2a91f1ed5c06a022346536b302d8a4fa61685662a7380c"
+  },
+  "count_unit": "rows_* count grasps (rows of grasps/transforms); rows_inserted counts table rows",
+  "files": {
+    "loaded": 0,
+    "not_attempted": 0,
+    "rejected": 0,
+    "skipped_identical": 0,
+    "validated_dry_run": 1
+  },
+  "finished_at_utc": "2026-11-30T22:40:57.753105Z",
+  "ingest_run_id": "5648ffea-24ba-41c5-8e38-371c0cb857ee",
+  "load_time_flags_failed": {
+    "load_pose_finite": 0,
+    "load_rotation_orthonormal": 0
+  },
+  "log_prefix": "logs/acronym_dryrun_20261130T224052Z_5648ffea",
+  "mode": "dry_run",
+  "problems": [],
+  "rejections": [],
+  "rejections_total": 0,
+  "rows_inserted": {
+    "asset_files": 0,
+    "grasp_metrics": 0,
+    "grasp_validity_flags": 0,
+    "grasps": 0,
+    "ingest_run_files": 0,
+    "object_physical_properties": 0,
+    "object_variants": 0,
+    "objects": 0,
+    "split_assignments": 0
+  },
+  "rows_loaded": 0,
+  "rows_parsed": 2000,
+  "rows_rejected": 0,
+  "rows_skipped": 0,
+  "run_status": "passed",
+  "script_name": "etl/import_acronym.py",
+  "script_version": "acronym-etl-v1.0.0 script-sha256:e68ccbf5e360",
+  "selection": {
+    "limit": null,
+    "only": [
+      "1Shelves_160684937ae737ec5057ad0f363d6ddd_0.009562610447288044"
+    ],
+    "selected_files": 1
+  },
+  "started_at_utc": "2026-11-30T22:40:52.533613Z",
+  "warnings": [],
+  "warnings_total": 0
+}
