@@ -1,25 +1,3 @@
--- CS430 Team 7 - working schema v1.1 (MySQL 8.0.29 or later; tested on 8.0.46).
--- Design authority: SHARED_DATABASE_CONTRACT.md v1.1 (takes precedence) and
--- CS430_Project_Instructions.pdf, sections 11-16.
--- Team 7 imports ACRONYM only. Tables used only by Dex-Net 2.1 or BODex are kept for
--- contract completeness (contract section 1) and stay empty for Team 7.
--- Twenty logical tables plus object_variants, which separates per-file/scale
--- metadata from mesh identity and avoids repeating it for every candidate grasp.
--- Reference seeds follow contract section 4 for all three datasets. hand_joints is NOT
--- seeded: its joint limits come only from fusion_reference_ddl.sql, which is unavailable.
--- No source objects, source grasps, simulation results or ingest runs are fabricated.
--- This file creates tables, indexes, constraints and views; the ETL is a separate script.
--- Re-running this same version preserves data rows and re-applies the contract
--- reference values. It is not a migration: CREATE TABLE IF NOT EXISTS never alters an
--- existing table, so a database built from an older draft must be rebuilt.
--- Natural keys/checksums must also be compared by ETL before skipping an existing row.
---
--- Collation policy (v1.1): every table declares DEFAULT CHARSET=utf8mb4
--- COLLATE=utf8mb4_0900_bin, so no column depends on the database default. Codes,
--- identifiers, frames and units are declared ascii/ascii_bin (case-sensitive, as the
--- contract requires). The database default below therefore affects no column; it matches
--- the instructions' example (section 4.4) and the existing cs430_team7.
-
 CREATE DATABASE IF NOT EXISTS cs430_team7
     CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;
 USE cs430_team7;

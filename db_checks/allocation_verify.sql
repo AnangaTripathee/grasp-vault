@@ -1,10 +1,3 @@
--- Team 7 allocation verification FIX v1.1.
--- Source allocation SHA-256: 9cd3146307e932ff325f82d588ff6bbe9fb0c7d5589bbc39352681b1b3cac73a
--- This file reads the permanent project tables. It writes ONLY session-local
--- TEMPORARY comparison tables, which disappear when this mysql connection closes.
--- It never drops/recreates/modifies cs430_team7 or any of its permanent tables.
--- Expected data is materialized once, with indexed ASCII/binary identities.
--- This avoids re-evaluating JSON_TABLE in nested joins and charset conversions.
 USE cs430_team7;
 DROP TEMPORARY TABLE IF EXISTS tmp_team7_expected;
 DROP TEMPORARY TABLE IF EXISTS tmp_team7_expected_objects;
